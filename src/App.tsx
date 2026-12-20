@@ -1,6 +1,7 @@
 import { Compass, Heart, Milestone, Plus, Sparkles, UserRound, type LucideIcon } from 'lucide-react'
 import { Tire } from './components/Tire'
 import { DemoNote } from './components/ui'
+import { SurveyCard } from './components/SurveyCard'
 import { cx } from './lib/format'
 import { StoreProvider, useStore, type Screen } from './lib/store'
 import { AddDestination } from './screens/AddDestination'
@@ -67,7 +68,8 @@ function Shell() {
         <button onClick={() => setSheet({ kind: 'add' })} className="mt-6 flex h-12 items-center justify-center gap-2 rounded-2xl border border-edge text-[15px] font-semibold hover:bg-panel2">
           <Plus size={18} /> Cadastrar destino
         </button>
-        <div className="mt-auto space-y-3 rounded-2xl bg-panel2/60 p-3.5">
+        <SurveyCard compact className="mt-auto" />
+        <div className="mt-3 space-y-3 rounded-2xl bg-panel2/60 p-3.5">
           <p className="text-[13px] leading-snug text-chalk/80">
             <b>Pneus</b> medem o lugar. <b>Vale a pilotagem</b> mede quanto rodar até ele.
           </p>

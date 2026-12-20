@@ -5,6 +5,7 @@ import { RowCard } from '../components/DestinationCard'
 import { worthColor } from '../components/RideWorth'
 import { TireRow } from '../components/Tire'
 import { Button, Cover, DemoNote } from '../components/ui'
+import { SurveyCard } from '../components/SurveyCard'
 import type { Place } from '../data/types'
 import { cx, fmtInt, relDate, WORTH_LABELS } from '../lib/format'
 import { useStore } from '../lib/store'
@@ -181,6 +182,8 @@ export function Profile() {
             )}
           </div>
         </section>
+
+        <SurveyCard className="mt-10" />
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-edge pt-5">
           <DemoNote />

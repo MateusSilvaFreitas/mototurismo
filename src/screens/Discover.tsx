@@ -4,6 +4,7 @@ import { FeatureCard, PosterCard } from '../components/DestinationCard'
 import { Scene } from '../components/Scene'
 import { Button, DemoNote } from '../components/ui'
 import { RouteCard } from '../components/RouteCard'
+import { SurveyCard } from '../components/SurveyCard'
 import { ROUTES } from '../data/routes'
 import type { Place } from '../data/types'
 import { HOME } from '../data/destinations'
@@ -118,6 +119,10 @@ export function Discover() {
       </header>
 
       <div className="space-y-9 pt-2">
+        <div className="px-4 lg:px-10">
+          <SurveyCard />
+        </div>
+
         <Rail title="Imperdíveis perto de você" subtitle="Nota alta e vale a pilotagem, em até 130 km" items={s.near} />
 
         <section className="px-4 lg:px-10">
