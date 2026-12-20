@@ -15,7 +15,7 @@ Abra o endereço que o Vite mostrar (normalmente http://localhost:5173). Para ge
 
 ## Publicação no GitHub Pages
 
-Cada push na branch `main` gera o build e publica em https://mateussilvafreitas.github.io/mototurismo/ pelo workflow `.github/workflows/deploy.yml`. Na primeira vez, ative em **Settings → Pages → Source: GitHub Actions**.
+Cada push na branch `main` gera o build e publica a pasta `dist` na branch `gh-pages` (workflow `.github/workflows/deploy.yml`). Em **Settings → Pages**, use **Deploy from a branch**, branch **gh-pages**, pasta **/ (root)**. O site fica em https://mateussilvafreitas.github.io/mototurismo/.
 
 ## O que tem no protótipo
 
