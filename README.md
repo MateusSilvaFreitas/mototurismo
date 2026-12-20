@@ -13,6 +13,10 @@ npm run dev
 
 Abra o endereço que o Vite mostrar (normalmente http://localhost:5173). Para gerar a versão de produção: `npm run build` e `npm run preview`.
 
+## Publicação no GitHub Pages
+
+Cada push na branch `main` gera o build e publica em https://mateussilvafreitas.github.io/mototurismo/ pelo workflow `.github/workflows/deploy.yml`. Na primeira vez, ative em **Settings → Pages → Source: GitHub Actions**.
+
 ## O que tem no protótipo
 
 | Área | O que dá para fazer |
